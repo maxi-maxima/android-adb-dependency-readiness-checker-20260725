@@ -1,0 +1,4 @@
+run adb shell pm list packages
+adb tcpip 5555
+scrcpy --turn-screen-off
+# fallback: use wireless debugging pairing
